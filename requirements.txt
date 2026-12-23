@@ -1,0 +1,10 @@
+mlfow
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+shap
+xgboost
+psycopg2
